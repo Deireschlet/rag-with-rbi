@@ -1,0 +1,11 @@
+[project]
+name = "rbi-workshop"
+version = "0.1.0"
+description = "News article analysis for political unrest metrics"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.3",
+    "pyarrow>=18.1.0",
+    "pypdf>=6.1.3",
+]
